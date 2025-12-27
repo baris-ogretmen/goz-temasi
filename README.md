@@ -1,0 +1,2 @@
+# goz-temasi
+eğitim oyunu
